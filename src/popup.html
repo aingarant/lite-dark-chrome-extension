@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LiteDark</title>
+    <link rel="stylesheet" href="./popup.css" />
+  </head>
+  <body>
+    <main class="panel">
+      <h1>LiteDark</h1>
+
+      <label class="toggle-row">
+        <span class="toggle-text">Enable on all sites</span>
+        <span class="switch">
+          <input id="globalToggle" type="checkbox" />
+          <span class="slider"></span>
+        </span>
+      </label>
+
+      <label class="toggle-row" id="siteRow">
+        <span class="toggle-text" id="siteLabel">Enable on this site</span>
+        <span class="switch">
+          <input id="siteToggle" type="checkbox" />
+          <span class="slider"></span>
+        </span>
+      </label>
+
+      <p id="hint"></p>
+
+      <section class="shortcuts">
+        <h2>Shortcuts</h2>
+        <p><kbd>Ctrl</kbd>/<kbd>Cmd</kbd>+<kbd>Shift</kbd>+<kbd>L</kbd> Toggle global</p>
+        <p><kbd>Ctrl</kbd>/<kbd>Cmd</kbd>+<kbd>Shift</kbd>+<kbd>S</kbd> Toggle this site</p>
+      </section>
+    </main>
+    <script src="./popup.js" type="module"></script>
+  </body>
+</html>
